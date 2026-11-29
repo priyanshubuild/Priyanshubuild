@@ -30,8 +30,8 @@ I'm **Priyanshu Gupta**, a software developer focused on **C++ & algorithms**, *
 <p align="center">
   <a href="https://github.com/priyanshubuild">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/readme/activity-compact-ed1482ce0d04.svg" />
-      <img src="assets/readme/activity-a0dd2df21559.svg" width="880" alt="433 profile contributions of all types and 74 active days in the past year. Separately, 486 all-time commits in owned public repositories. Monthly contribution chart." />
+      <source media="(max-width: 600px)" srcset="assets/readme/activity-compact-04fe02fcba35.svg" />
+      <img src="assets/readme/activity-b338345f148e.svg" width="880" alt="433 profile contributions of all types and 74 active days in the past year. Separately, 487 all-time commits in owned public repositories. Monthly contribution chart." />
     </picture>
   </a>
 </p>
