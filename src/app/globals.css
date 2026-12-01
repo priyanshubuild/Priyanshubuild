@@ -4,6 +4,14 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Color only the dot, keeping the original glyph and responsive typography. */
+.green-i-dot {
+  background: linear-gradient(to bottom, #22c55e 35%, #fff 35%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);

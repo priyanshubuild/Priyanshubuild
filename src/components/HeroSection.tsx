@@ -12,7 +12,7 @@ const HeroSection = () => {
             <h1 className="font-space-grotesk text-4xl leading-tight font-semibold tracking-tight sm:text-6xl md:text-7xl lg:text-8xl xl:text-[130px]">
               <span className="flex items-center gap-4">
                 <span>
-                  Hi I&apos;m Priyanshu
+                  Hi I&apos;m Pr<span className="green-i-dot">i</span>yanshu
                   <span className="sr-only"> Gupta</span>{" "}
                 </span>
                 <a

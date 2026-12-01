@@ -26,13 +26,16 @@ const rulers = Array.from({ length: 21 }, (_, i) => {
 }).join("");
 function header(caption) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210">
+  <defs>
+    <linearGradient id="name-i-dot" x1="0" y1="72" x2="0" y2="106" gradientUnits="userSpaceOnUse"><stop offset="25%" stop-color="#22c55e"/><stop offset="25%" stop-color="#fafafa"/></linearGradient>
+  </defs>
   <rect width="880" height="210" rx="12" fill="#09090b"/>
   <g stroke="#242429" stroke-width="1"><path d="M28 0v210M852 0v210M28 48h824M28 160h824"/>${rulers}</g>
   <g font-family="Arial,sans-serif">
     <text x="60" y="31" fill="#ededf0" font-size="13" font-weight="600">@code by PRIYANSHU</text>
     <circle cx="647" cy="26" r="3" fill="#22c55e"/>
     <text x="661" y="30" fill="#b0b0bb" font-size="10" letter-spacing="1.1">OPEN TO INTERNSHIPS</text>
-    <text x="60" y="106" fill="#fafafa" font-size="46" font-weight="700" letter-spacing="-1.5">Priyanshu Gupta</text>
+    <text x="60" y="106" fill="#fafafa" font-size="46" font-weight="700" letter-spacing="-1.5">Pr<tspan fill="url(#name-i-dot)">i</tspan>yanshu Gupta</text>
     <text x="60" y="143" fill="#fafafa" font-size="25" font-weight="700" letter-spacing="-.5">I build &amp; solve.</text>
     <text x="310" y="141" fill="#b0b0bb" font-size="15">Software Developer &amp; Systems Engineer</text>
   </g>
