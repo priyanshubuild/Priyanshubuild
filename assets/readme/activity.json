@@ -2,16 +2,6 @@
   "calendar": {
     "days": [
       {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0
-      },
-      {
         "date": "2025-12-04",
         "count": 0,
         "level": 0
@@ -1825,19 +1815,29 @@
         "date": "2026-12-01",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0,
+        "level": 0
       }
     ],
-    "from": "2025-12-02",
-    "to": "2026-12-01",
+    "from": "2025-12-04",
+    "to": "2026-12-03",
     "timeZone": "Asia/Kolkata",
-    "fetchedAt": "2026-12-01T16:18:54.492Z"
+    "fetchedAt": "2026-12-02T21:46:16.082Z"
   },
   "repositories": {
     "repos": [
       {
         "name": "Priyanshubuild",
         "href": "https://github.com/priyanshubuild/Priyanshubuild",
-        "count": 130
+        "count": 132
       },
       {
         "name": "DSA-Grind",
@@ -1860,6 +1860,11 @@
         "count": 38
       },
       {
+        "name": "Apoorv-0747",
+        "href": "https://github.com/priyanshubuild/Apoorv-0747",
+        "count": 37
+      },
+      {
         "name": "FSD-BACKEND",
         "href": "https://github.com/priyanshubuild/FSD-BACKEND",
         "count": 34
@@ -1868,11 +1873,6 @@
         "name": "leetcode-progress",
         "href": "https://github.com/priyanshubuild/leetcode-progress",
         "count": 29
-      },
-      {
-        "name": "Apoorv-0747",
-        "href": "https://github.com/priyanshubuild/Apoorv-0747",
-        "count": 17
       },
       {
         "name": "speedflow",
@@ -1922,12 +1922,12 @@
     ],
     "scope": "all-time",
     "source": "github-default-branches",
-    "fetchedAt": "2026-12-01T16:18:54.606Z"
+    "fetchedAt": "2026-12-02T21:46:16.218Z"
   },
   "languages": {
     "lines": {
-      "JavaScript": 7868,
-      "CSS": 5548,
+      "JavaScript": 7871,
+      "CSS": 5554,
       "HTML": 3764,
       "TypeScript": 3403,
       "C++": 2150,
@@ -2028,11 +2028,11 @@
       },
       {
         "repository": "priyanshubuild/Priyanshubuild",
-        "commit": "c6eaf6f8dace7b32e8dd50b5f764b88fa737276e",
+        "commit": "685b152c820465a66890f06e9ce6557cdf730065",
         "lines": {
           "TypeScript": 3403,
-          "JavaScript": 1410,
-          "CSS": 341,
+          "JavaScript": 1413,
+          "CSS": 347,
           "Python": 161
         }
       },
@@ -2061,7 +2061,7 @@
         "lines": {}
       }
     ],
-    "fetchedAt": "2026-12-01T16:19:22.781711+00:00",
+    "fetchedAt": "2026-12-02T21:46:51.118809+00:00",
     "counter": "cloc 2.10",
     "scope": "public-non-fork-default-branches"
   }
