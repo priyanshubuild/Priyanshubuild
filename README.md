@@ -9,6 +9,8 @@
 
 I'm **Priyanshu Gupta**, a software developer focused on **C++ & algorithms**, **Linux systems**, and **React / Next.js** development. I like understanding how things work, solving problems, and turning what I learn into working projects. Open to **internships and collaboration**.
 
+My GitHub account is **[@priyanshubuild](https://github.com/priyanshubuild)**, and my personal website is **[priyanshugupta.com](https://priyanshugupta.com/)**.
+
 <p align="center">
   <a href="https://github.com/priyanshubuild"><img src="https://hits.sh/github.com/priyanshubuild.svg?label=PROFILE%20VIEWS&amp;color=3f3f46&amp;labelColor=18181b" alt="Profile views — page loads since this counter was added" /></a>
 </p>

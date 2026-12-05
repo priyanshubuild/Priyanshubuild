@@ -9,6 +9,12 @@ const About = () => {
           Hello! I’m <span className="text-neutral-200 font-medium">Priyanshu Gupta</span>, a <span className="text-neutral-200 font-medium">Software Developer &amp; Computer Science Engineer</span> focusing on core problem solving and systems engineering.
         </p>
         <p className="mb-4 leading-relaxed text-base sm:text-lg md:text-xl text-[#A6A6A6]">
+          This is my personal site, and my GitHub account is{" "}
+          <a href="https://github.com/priyanshubuild" className="text-neutral-200 font-medium underline underline-offset-4 hover:text-white">
+            @priyanshubuild
+          </a>.
+        </p>
+        <p className="mb-4 leading-relaxed text-base sm:text-lg md:text-xl text-[#A6A6A6]">
           I spend my time diving deep into <span className="text-white font-medium">Data Structures &amp; Algorithms (C++)</span>, navigating the <span className="text-white font-medium">Linux command line</span>, and understanding computer systems from first principles.
         </p>
         <p className="mb-4 leading-relaxed text-base sm:text-lg md:text-xl text-[#A6A6A6]">
@@ -28,7 +34,7 @@ const About = () => {
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-white hover:text-neutral-400 transition-colors text-sm sm:text-base"
           >
-            GitHub <ArrowUpRight size={16} />
+            GitHub @priyanshubuild <ArrowUpRight size={16} />
           </a>
           <a
             href="https://leetcode.com/u/Priyanshubuild/"
