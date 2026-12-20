@@ -2,11 +2,6 @@
   "calendar": {
     "days": [
       {
-        "date": "2025-12-20",
-        "count": 0,
-        "level": 0
-      },
-      {
         "date": "2025-12-21",
         "count": 0,
         "level": 0
@@ -1825,24 +1820,29 @@
         "date": "2026-12-19",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0,
+        "level": 0
       }
     ],
-    "from": "2025-12-20",
-    "to": "2026-12-19",
+    "from": "2025-12-21",
+    "to": "2026-12-20",
     "timeZone": "Asia/Kolkata",
-    "fetchedAt": "2026-12-19T05:29:51.842Z"
+    "fetchedAt": "2026-12-20T05:24:09.289Z"
   },
   "repositories": {
     "repos": [
       {
         "name": "CodeChef-ABESEC-CHAPTER",
         "href": "https://github.com/priyanshubuild/CodeChef-ABESEC-CHAPTER",
-        "count": 184
+        "count": 186
       },
       {
         "name": "Priyanshubuild",
         "href": "https://github.com/priyanshubuild/Priyanshubuild",
-        "count": 149
+        "count": 150
       },
       {
         "name": "DSA-Grind",
@@ -1932,7 +1932,7 @@
     ],
     "scope": "all-time",
     "source": "github-default-branches",
-    "fetchedAt": "2026-12-19T05:29:51.605Z"
+    "fetchedAt": "2026-12-20T05:24:09.227Z"
   },
   "languages": {
     "lines": {
@@ -2045,7 +2045,7 @@
       },
       {
         "repository": "priyanshubuild/Priyanshubuild",
-        "commit": "6b29fbca08a8210d42915c533f7e73684d67f4fc",
+        "commit": "08e50cb5aa368d6e7a310bef484eee3ebe472aed",
         "lines": {
           "TypeScript": 3403,
           "JavaScript": 1413,
@@ -2078,7 +2078,7 @@
         "lines": {}
       }
     ],
-    "fetchedAt": "2026-12-19T05:30:17.801524+00:00",
+    "fetchedAt": "2026-12-20T05:24:34.281550+00:00",
     "counter": "cloc 2.10",
     "scope": "public-non-fork-default-branches"
   }
