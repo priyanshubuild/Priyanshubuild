@@ -2,11 +2,6 @@
   "calendar": {
     "days": [
       {
-        "date": "2025-12-24",
-        "count": 0,
-        "level": 0
-      },
-      {
         "date": "2025-12-25",
         "count": 0,
         "level": 0
@@ -1825,12 +1820,17 @@
         "date": "2026-12-23",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0,
+        "level": 0
       }
     ],
-    "from": "2025-12-24",
-    "to": "2026-12-23",
+    "from": "2025-12-25",
+    "to": "2026-12-24",
     "timeZone": "Asia/Kolkata",
-    "fetchedAt": "2026-12-23T06:19:14.351Z"
+    "fetchedAt": "2026-12-24T06:27:49.911Z"
   },
   "repositories": {
     "repos": [
@@ -1842,7 +1842,7 @@
       {
         "name": "Priyanshubuild",
         "href": "https://github.com/priyanshubuild/Priyanshubuild",
-        "count": 153
+        "count": 154
       },
       {
         "name": "DSA-Grind",
@@ -1932,7 +1932,7 @@
     ],
     "scope": "all-time",
     "source": "github-default-branches",
-    "fetchedAt": "2026-12-23T06:19:14.236Z"
+    "fetchedAt": "2026-12-24T06:27:49.829Z"
   },
   "languages": {
     "lines": {
@@ -2045,7 +2045,7 @@
       },
       {
         "repository": "priyanshubuild/Priyanshubuild",
-        "commit": "0d45cdfabc72cc263e4bbee129d8deed76dc8f45",
+        "commit": "49691d458ade12eba816e911f815c47acb319b3b",
         "lines": {
           "TypeScript": 3403,
           "JavaScript": 1413,
@@ -2078,7 +2078,7 @@
         "lines": {}
       }
     ],
-    "fetchedAt": "2026-12-23T06:19:31.907895+00:00",
+    "fetchedAt": "2026-12-24T06:28:15.866775+00:00",
     "counter": "cloc 2.10",
     "scope": "public-non-fork-default-branches"
   }
