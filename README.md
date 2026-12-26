@@ -30,8 +30,8 @@ I'm **Priyanshu Gupta**, a software developer focused on **C++ & algorithms**, *
 <p align="center">
   <a href="https://github.com/priyanshubuild">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/readme/activity-compact-98be93398a8d.svg" />
-      <img src="assets/readme/activity-4dd72645512b.svg" width="880" alt="438 profile contributions of all types and 73 active days in the past year. Separately, 737 all-time commits in owned public repositories. Monthly contribution chart." />
+      <source media="(max-width: 600px)" srcset="assets/readme/activity-compact-057fade0263a.svg" />
+      <img src="assets/readme/activity-71aa237e3f0d.svg" width="880" alt="439 profile contributions of all types and 73 active days in the past year. Separately, 739 all-time commits in owned public repositories. Monthly contribution chart." />
     </picture>
   </a>
 </p>
@@ -39,8 +39,8 @@ I'm **Priyanshu Gupta**, a software developer focused on **C++ & algorithms**, *
 <p align="center">
   <a href="https://github.com/priyanshubuild?tab=repositories">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/readme/languages-compact-606b71222779.svg" />
-      <img src="assets/readme/languages-5b0b35e57ce9.svg" width="880" alt="Combined public repository language percentages by source lines: JavaScript 32%, CSS 22.6%, HTML 15.3%, TypeScript 13.8%, C++ 8.9%, Python 7.5%" />
+      <source media="(max-width: 600px)" srcset="assets/readme/languages-compact-4f3392417ead.svg" />
+      <img src="assets/readme/languages-d67399a1e66f.svg" width="880" alt="Combined public repository language percentages by source lines: JavaScript 38.3%, CSS 22%, HTML 13.4%, TypeScript 12%, C++ 7.7%, Python 6.6%" />
     </picture>
   </a>
 </p>

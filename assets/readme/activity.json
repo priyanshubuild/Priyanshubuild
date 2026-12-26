@@ -2,11 +2,6 @@
   "calendar": {
     "days": [
       {
-        "date": "2025-12-26",
-        "count": 1,
-        "level": 1
-      },
-      {
         "date": "2025-12-27",
         "count": 0,
         "level": 0
@@ -1823,14 +1818,19 @@
       },
       {
         "date": "2026-12-25",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-12-26",
         "count": 0,
         "level": 0
       }
     ],
-    "from": "2025-12-26",
-    "to": "2026-12-25",
+    "from": "2025-12-27",
+    "to": "2026-12-26",
     "timeZone": "Asia/Kolkata",
-    "fetchedAt": "2026-12-25T06:35:29.637Z"
+    "fetchedAt": "2026-12-26T06:19:54.056Z"
   },
   "repositories": {
     "repos": [
@@ -1842,7 +1842,7 @@
       {
         "name": "Priyanshubuild",
         "href": "https://github.com/priyanshubuild/Priyanshubuild",
-        "count": 155
+        "count": 156
       },
       {
         "name": "DSA-Grind",
@@ -1925,6 +1925,11 @@
         "count": 1
       },
       {
+        "name": "india-biennale-redesign",
+        "href": "https://github.com/priyanshubuild/india-biennale-redesign",
+        "count": 1
+      },
+      {
         "name": "TypeRave",
         "href": "https://github.com/priyanshubuild/TypeRave",
         "count": 1
@@ -1932,13 +1937,13 @@
     ],
     "scope": "all-time",
     "source": "github-default-branches",
-    "fetchedAt": "2026-12-25T06:35:29.433Z"
+    "fetchedAt": "2026-12-26T06:19:53.895Z"
   },
   "languages": {
     "lines": {
-      "JavaScript": 7871,
-      "CSS": 5554,
-      "HTML": 3764,
+      "JavaScript": 10835,
+      "CSS": 6232,
+      "HTML": 3782,
       "TypeScript": 3403,
       "C++": 2181,
       "Python": 1855
@@ -2037,6 +2042,15 @@
         }
       },
       {
+        "repository": "priyanshubuild/india-biennale-redesign",
+        "commit": "d57ad3706f40a1f2cb0b020d0da9168c93c290dc",
+        "lines": {
+          "JavaScript": 2964,
+          "CSS": 678,
+          "HTML": 18
+        }
+      },
+      {
         "repository": "priyanshubuild/leetcode-progress",
         "commit": "dbefa8bce7384e2b4b6481439c4a545e31dd8fc7",
         "lines": {
@@ -2045,7 +2059,7 @@
       },
       {
         "repository": "priyanshubuild/Priyanshubuild",
-        "commit": "11bf73f65ce9fe86d3a85586b5d4ccc02a91c48c",
+        "commit": "17f7e7e965d2f8d405c7ca9f92e9e6ab839bbd4e",
         "lines": {
           "TypeScript": 3403,
           "JavaScript": 1413,
@@ -2078,7 +2092,7 @@
         "lines": {}
       }
     ],
-    "fetchedAt": "2026-12-25T06:35:58.180281+00:00",
+    "fetchedAt": "2026-12-26T06:20:13.270248+00:00",
     "counter": "cloc 2.10",
     "scope": "public-non-fork-default-branches"
   }
